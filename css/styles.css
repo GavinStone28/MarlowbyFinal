@@ -42,7 +42,7 @@
   --bs-danger: #dc3545;
   --bs-light: #f8f9fa;
   --bs-dark: #212529;
-  --bs-primary-rgb: rgb: 0, 0, 0;
+  --bs-primary-rgb: 59, 94, 75;
   --bs-secondary-rgb: 43, 71, 56;
   --bs-success-rgb: 25, 135, 84;
   --bs-info-rgb: 13, 202, 240;
@@ -10864,7 +10864,7 @@ p {
 }
 
 .site-heading-lower {
-  color: #2B4738;
+  color: #000000;
 }
 
 .page-section {

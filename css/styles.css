@@ -10841,7 +10841,7 @@ p {
 }
 
 .text-faded {
-  color: #000000;
+  color: #fff;
 }
 
 .site-heading {
@@ -10875,6 +10875,7 @@ p {
 
 .section-heading {
   text-transform: uppercase;
+  color: #000;
 }
 .section-heading .section-heading-upper {
   display: block;

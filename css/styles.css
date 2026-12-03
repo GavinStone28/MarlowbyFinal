@@ -2853,7 +2853,7 @@ textarea.form-control-lg {
   --bs-btn-hover-border-color: #EEF1EC;
   --bs-btn-focus-shadow-rgb: 196, 142, 73;
   --bs-btn-active-color: #000;
-  --bs-btn-active-bg: #ebb978;
+  --bs-btn-active-bg: #EEF1EC;
   --bs-btn-active-border-color: ##EEF1EC;
   --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
   --bs-btn-disabled-color: #000;
@@ -6698,8 +6698,9 @@ textarea.form-control-lg {
 .link-primary {
   color: #e6a756 !important;
 }
+/* here next */
 .link-primary:hover, .link-primary:focus {
-  color: #ebb978 !important;
+  color: #EEF1EC !important;
 }
 
 .link-secondary {

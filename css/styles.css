@@ -11047,3 +11047,7 @@ p {
     float: right;
   }
 }
+  .intro .team-img {
+    width: 50%;
+    float: right;
+  }

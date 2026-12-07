@@ -11041,5 +11041,6 @@ p {
   font-size: 1.2rem;
 }
 .team-img {
-  witdth: 25%;
+  float: right;
+  width: 25%;
 }

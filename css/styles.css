@@ -11040,7 +11040,11 @@ p {
 .address strong {
   font-size: 1.2rem;
 }
-.team-img {
+.team-img-right {
   float: right;
-  width: 25%;
+  width: 60%;
+}
+.team-img-left {
+  float: left;
+  width: 60%;
 }

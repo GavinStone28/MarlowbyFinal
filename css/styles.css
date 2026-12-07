@@ -11040,6 +11040,7 @@ p {
 .address strong {
   font-size: 1.2rem;
 }
+
 .team-img-right {
   float: right;
   width: 50%;
@@ -11061,26 +11062,16 @@ p {
     margin-top: 3rem;
     position: absolute;
 }
-  .intro .team-text-left .intro-button {
-    width: 100%;
-    left: 0;
-    position: absolute;
-    bottom: -2rem;
-  }
-}
+
+
 @media (min-width: 1200px) {
   .intro .team-text-left {
     width: 45%;
   }
 }
-  .intro .team-text-left .intro-button {
-    width: 100%;
-    right: 0;
-    position: absolute;
-    bottom: -2rem;
-  }
-}
+
 @media (min-width: 1200px) {
-  .intro .team-text-left {
+  .intro .team-text-right {
     width: 45%;
   }
+}

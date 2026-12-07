@@ -11043,13 +11043,13 @@ p {
 
 @media (min-width: 992px) {
   .intro .team-img {
-    width: 75%;
+    width: 50%;
     float: right;
   }
 }
 @media (max-width: 992px) {
   .intro .team-img {
-    width: 100%;
+    width: 75%;
     float: right;
   }
 }

@@ -11041,9 +11041,9 @@ p {
   font-size: 1.2rem;
 }
 
-.team-img-right {
-  float: right;
-  width: 75%;
+@media (min-width: 992px) {
+  .intro .team-img {
+    width: 50%;
+    float: right;
+  }
 }
-
-

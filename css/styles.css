@@ -8098,6 +8098,11 @@ textarea.form-control-lg {
   color: #D8C394 !important;
 }
 
+.text-title {
+  --bs-text-opacity: 1;
+  color: #D8C394 !important;
+}
+
 .text-black-50 {
   --bs-text-opacity: 1;
   color: rgba(0, 0, 0, 0.5) !important;

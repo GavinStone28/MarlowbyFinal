@@ -10973,7 +10973,11 @@ p {
 }
 /* Foot color */
 .footer {
-  background-color: rgba(238, 241, 236, 0.9);
+  background-color: rgba(43, 71, 56, 0.9);
+}
+
+.foot-text {
+  color: #fff;
 }
 
 .intro {

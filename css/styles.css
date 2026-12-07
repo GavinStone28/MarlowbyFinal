@@ -11032,7 +11032,7 @@ p {
 }
 @media (min-width: 992px) {
   .list-hours {
-    width: 50%;
+    width: 65%;
     font-size: 1.1rem;
   }
 }
@@ -11043,7 +11043,7 @@ p {
 
 .team-img-right {
   float: right;
-  width: 50%;
+  width: 65%;
 }
 
 

@@ -4165,7 +4165,7 @@ textarea.form-control-lg {
   --bs-card-cap-color: ;
   --bs-card-height: ;
   --bs-card-color: ;
-  --bs-card-bg: #3B5E4B;
+  --bs-card-bg: #EEF1EC;
   --bs-card-img-overlay-padding: 1rem;
   --bs-card-group-margin: 0.75rem;
   position: relative;
@@ -8100,7 +8100,7 @@ textarea.form-control-lg {
 
 .text-title {
   --bs-text-opacity: 1;
-  color: #D8C394 !important;
+  color: #3B5E4B !important;
 }
 
 .text-black-50 {

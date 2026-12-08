@@ -11078,7 +11078,7 @@ p {
 /* Pricing Title */
 .pricing .card-title {
   margin: 0.5rem 0;
-  font-size: 1.25rem;
+  font-size: 1.5rem;
   letter-spacing: .1rem;
   font-weight: bold;
 }
@@ -11090,7 +11090,7 @@ p {
 }
 
 .pricing .card-price .period {
-  font-size: 0.5rem;
+  font-size: 0.25rem;
 }
 
 .pricing ul li {

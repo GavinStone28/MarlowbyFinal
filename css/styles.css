@@ -2847,17 +2847,17 @@ textarea.form-control-lg {
 /* Button Colors */
 .btn-primary {
   --bs-btn-color: #000;
-  --bs-btn-bg: #EEF1EC;
-  --bs-btn-border-color: #EEF1EC;
-  --bs-btn-hover-color: #000;
+  --bs-btn-bg: #2B4738;
+  --bs-btn-border-color: #2B4738;
+  --bs-btn-hover-color: #fff;
   --bs-btn-hover-bg: #EEF1EC;
   --bs-btn-hover-border-color: #EEF1EC;
   --bs-btn-focus-shadow-rgb: 196, 142, 73;
-  --bs-btn-active-color: #000;
+  --bs-btn-active-color: #fff;
   --bs-btn-active-bg: #EEF1EC;
   --bs-btn-active-border-color: ##EEF1EC;
   --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
-  --bs-btn-disabled-color: #000;
+  --bs-btn-disabled-color: #fff;
   --bs-btn-disabled-bg: #EEF1EC;
   --bs-btn-disabled-border-color: #EEF1EC;
 }

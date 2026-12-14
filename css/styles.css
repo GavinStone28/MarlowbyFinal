@@ -10973,6 +10973,7 @@ p {
 }
 /* Foot color */
 .footer {
+  color: fff;
   background-color: rgba(43, 71, 56, 0.9);
 }
 

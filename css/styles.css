@@ -11053,7 +11053,7 @@ p {
 
 @media (min-width: 992px) {
   .intro .team-img {
-    width: 50%;
+    width: 35%;
     float: right;
   }
 }

@@ -10836,7 +10836,7 @@ textarea.form-control-lg {
 }
 /* background tint, Whitest */
 body {
-  background-image: linear-gradient(rgba(238, 241, 236, 0.65), rgba(238, 241, 236, 0.65)), url("../assets/img/bg.jpg");
+  background-image: linear-gradient(rgba(238, 241, 236, 0.65), rgba(238, 241, 236, 0.65)), url("../assets/img/bg.webp");
   background-attachment: fixed;
   background-position: center;
   background-size: cover;
@@ -11053,8 +11053,7 @@ p {
 
 @media (min-width: 992px) {
   .intro .team-img {
-    width: 3000px;
-    height: 2000px;
+    width: 50%;
     float: right;
   }
 }

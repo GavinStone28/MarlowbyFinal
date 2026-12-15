@@ -11067,7 +11067,6 @@ p {
 }
 @media (max-width: 992px) {
   .product-item {
-    display: flex; 
     justify-content: center;
     margin-bottom: 8em;
   }

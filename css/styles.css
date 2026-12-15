@@ -2849,8 +2849,8 @@ textarea.form-control-lg {
   --bs-btn-color: #fff;
   --bs-btn-bg: #2B4738;
   --bs-btn-border-color: #2B4738;
-  --bs-btn-hover-color: #fff;
-  --bs-btn-hover-bg: #EEF1EC;
+  --bs-btn-hover-color: #2B4738;
+  --bs-btn-hover-bg: #2B4738;
   --bs-btn-hover-border-color: #EEF1EC;
   --bs-btn-focus-shadow-rgb: 196, 142, 73;
   --bs-btn-active-color: #fff;

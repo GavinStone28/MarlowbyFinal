@@ -11066,9 +11066,10 @@ p {
   }
 }
 @media (max-width: 992px) {
-  .product-item {
+  .product-item .product-item-img {
     justify-content: center;
     margin-bottom: 8em;
+    margin-top: 8em;
   }
 }
 

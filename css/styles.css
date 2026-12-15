@@ -11064,6 +11064,12 @@ p {
     margin-bottom: 1em;
   }
 }
+@media (max-width: 992px) {
+  .product-item .section-heading {
+    float: middle;
+    margin-bottom: 8em;
+  }
+}
 /* Pricing Tables */
 
 .pricing .card {

@@ -11065,7 +11065,7 @@ p {
   }
 }
 @media (max-width: 992px) {
-  .product-item .section-heading {
+  .product-item {
     float: middle;
     margin-bottom: 8em;
   }
